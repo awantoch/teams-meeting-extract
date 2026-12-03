@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teams Meeting Extract"
+  short_description: "Save Teams recordings and timestamped transcripts"
+  default_prompt: "Use $teams-meeting-extract to save this Teams recording and its transcript to the workspace."
